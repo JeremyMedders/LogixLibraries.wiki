@@ -22,5 +22,5 @@
 ## Standards
 ### ISO 8601
 
-## UDT Dependencies
+## Dependencies
 * ST_T_DT
