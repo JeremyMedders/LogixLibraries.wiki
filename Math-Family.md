@@ -39,3 +39,26 @@
 * AO_Math_CxTAN
 * AO_Math_CxTANH
 * AO_Math_CxVAL
+
+## Vector Instructions
+* AO_Math_VABS
+* AO_Math_VADD
+* AO_Math_VANG
+* AO_Math_VCPRO
+* AO_Math_VDPRO
+* AO_Math_VEQU
+* AO_Math_VMOV
+* AO_Math_VMULS
+* AO_Math_VNEQ
+* AO_Math_VNORM
+* AO_Math_VNULL
+* AO_Math_VORTH
+* AO_Math_VPARA
+* AO_Math_VREV
+* AO_Math_VSQMAG
+* AO_Math_VSUB
+* AO_Math_VXANG
+* AO_Math_VYANG
+* AO_Math_VZANG
+
+## Physical / Environmental Instructions
