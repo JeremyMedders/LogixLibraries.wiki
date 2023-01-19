@@ -77,3 +77,5 @@
 * AO_Math_WetBulb
 
 ## Dependencies
+* UDT: ST_Math_Complex
+* UDT: ST_Math_Vector3D
