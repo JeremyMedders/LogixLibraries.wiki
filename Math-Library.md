@@ -1,6 +1,6 @@
 # Overview
 
-## Complex Instructions
+## Complex Math
 ### AO_Math_CxABS
 Finds the absolute value of a complex number.
 ### AO_Math_CxACOS
@@ -76,7 +76,7 @@ Finds the tangent of a complex number.
 Finds the hyperbolic tangent of a complex number.
 ### AO_Math_CxVAL
 
-## Vector Instructions
+## Vector Math
 ### AO_Math_VABS
 ### AO_Math_VADD
 ### AO_Math_VANG
@@ -97,7 +97,7 @@ Finds the hyperbolic tangent of a complex number.
 ### AO_Math_VYANG
 ### AO_Math_VZANG
 
-## Physical / Enviro Instructions
+## Physical / Enviro Math
 ### AO_Math_AtmosPressure
 ### AO_Math_RelativeHumidity
 ### AO_Math_RTD
