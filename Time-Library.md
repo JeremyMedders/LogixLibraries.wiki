@@ -17,7 +17,7 @@
 ### AO_T_ToStrHHMMSS
 ### AO_T_ToStrMMSS
 
-## Formats Supported
+## Formats
 
 ## UDT Dependencies
 * ST_T_DT
