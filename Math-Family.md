@@ -62,3 +62,16 @@
 * AO_Math_VZANG
 
 ## Physical / Environmental
+* AO_Math_AtmosPressure
+* AO_Math_RelativeHumidity
+* AO_Math_RTD
+* AO_Math_ThermoAny
+* AO_Math_ThermoB
+* AO_Math_ThermoE
+* AO_Math_ThermoJ
+* AO_Math_ThermoK
+* AO_Math_ThermoN
+* AO_Math_ThermoR
+* AO_Math_ThermoS
+* AO_Math_ThermoT
+* AO_Math_WetBulb
