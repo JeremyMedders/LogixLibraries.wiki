@@ -1,6 +1,6 @@
 # Overview
 
-## Complex
+## Complex Instructions
 ### AO_Math_CxABS
 ### AO_Math_CxACOS
 ### AO_Math_CxACOSH
@@ -40,7 +40,7 @@
 ### AO_Math_CxTANH
 ### AO_Math_CxVAL
 
-## Vector
+## Vector Instructions
 ### AO_Math_VABS
 ### AO_Math_VADD
 ### AO_Math_VANG
@@ -61,7 +61,7 @@
 ### AO_Math_VYANG
 ### AO_Math_VZANG
 
-## Physical / Environmental
+## Physical / Enviro Instructions
 ### AO_Math_AtmosPressure
 ### AO_Math_RelativeHumidity
 ### AO_Math_RTD
