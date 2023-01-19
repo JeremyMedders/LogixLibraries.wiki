@@ -2,7 +2,7 @@
 
 ## Devices
 
-## Hardware Classes
+## Hardware Types
 * Analog Input
 * Analog Output
 * Burner
