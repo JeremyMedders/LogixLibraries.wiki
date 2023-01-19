@@ -1,8 +1,8 @@
 ## Calculation
 * AO_T_DayOfWeek
+* AO_T_Delta
 
 ## Comparison
-* AO_T_DTDelta
 * AO_T_DTEQU
 * AO_T_DTGEQ
 * AO_T_DTGRT
