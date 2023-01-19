@@ -1,10 +1,9 @@
 # Overview
 
-# AOIs
-## Parameter Types
-* Input
-* Output
-* In/Out
-## Parameter Attributes
+# Parameter Types
+## Input
+## Output
+## In/Out
 
-# UDTs
+# Parameter Attributes
+## Access
