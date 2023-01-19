@@ -2,42 +2,78 @@
 
 ## Complex Instructions
 ### AO_Math_CxABS
+Finds the absolute value of a complex number.
 ### AO_Math_CxACOS
+Finds the arccosine of a complex number.
 ### AO_Math_CxACOSH
+Finds the hyperbolic arccosine of a complex number.
 ### AO_Math_CxADD
+Adds two complex numbers.
 ### AO_Math_CxARG
+Finds the phase angle of a complex number.
 ### AO_Math_CxASIN
+Finds the arcsine of a complex number.
 ### AO_Math_CxASINH
+Finds the hyperbolic arcsine of a complex number.
 ### AO_Math_CxATAN
+Finds the arctangent of a complex number.
 ### AO_Math_CxATANH
+Finds the hyperbolic arctangent of a complex number.
 ### AO_Math_CxCONJ
+Finds the conjugate of a complex number.
 ### AO_Math_CxCOS
+Finds the cosine of a complex number.
 ### AO_Math_CxCOSH
+Finds the hyperbolic cosine of a complex number.
 ### AO_Math_CxCOT
+Finds the cotangent of a complex number.
 ### AO_Math_CxCOTH
+Finds the hyperbolic cotangent of a complex number.
 ### AO_Math_CxCSC
+Finds the cosecant of a complex number.
 ### AO_Math_CxCSCH
+Finds the hyperbolic cosecant of a complex number.
 ### AO_Math_CxDIV
+Divides two complex numbers.
 ### AO_Math_CxEXP
+Finds the exponent of a complex number.
 ### AO_Math_CxIMAG
+Imaginary part of a complex number.
 ### AO_Math_CxINV
+Finds the inverse of a complex number.
 ### AO_Math_CxLOG
+Finds the logarithm of a complex number.
 ### AO_Math_CxLOG10
+Finds the logarithm (base-10) of a complex number.
 ### AO_Math_CxLOGB
+Finds the logarithm (base-B) of a complex number.
 ### AO_Math_CxMOV
+Copies a complex number into another.
 ### AO_Math_CxMUL
+Multiplies two complex numbers.
 ### AO_Math_CxPOL
+Finds the complex number for a given polar form.
 ### AO_Math_CxPOW
+Finds the power function of a complex number.
 ### AO_Math_CxREAL
+Real part of a complex number.
 ### AO_Math_CxSEC
+Finds the secant of a complex number.
 ### AO_Math_CxSECH
+Finds the hyperbolic secant of a complex number.
 ### AO_Math_CxSET
 ### AO_Math_CxSIN
+Finds the sine of a complex number.
 ### AO_Math_CxSINH
+Finds the hyperbolic sine of a complex number.
 ### AO_Math_CxSQRT
+Finds the square root of a complex number.
 ### AO_Math_CxSUB
+Subtracts two complex numbers.
 ### AO_Math_CxTAN
+Finds the tangent of a complex number.
 ### AO_Math_CxTANH
+Finds the hyperbolic tangent of a complex number.
 ### AO_Math_CxVAL
 
 ## Vector Instructions
