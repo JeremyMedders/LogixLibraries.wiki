@@ -1,4 +1,8 @@
-## Classes
+## Vendors
+
+## Devices
+
+## Hardware Classes
 * Analog Input
 * Analog Output
 * Burner
@@ -15,6 +19,4 @@
 * Variable Speed Drive
 * Weigh Scale
 
-## Vendors
-## Hardware
 
