@@ -114,4 +114,4 @@ Finds the hyperbolic tangent of a complex number.
 
 ## Dependencies
 * UDT: ST_Math_Complex
-* UDT: ST_Math_Vxector3D
+* UDT: ST_Math_Vector3D
