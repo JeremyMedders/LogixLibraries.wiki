@@ -1,7 +1,7 @@
 # Overview
 
 ## Instructions
-### AO_MBTCP_Client
-### AO_MBTCP_Server
+### MBTCP_Client
+### MBTCP_Server
 
 ## Dependencies
