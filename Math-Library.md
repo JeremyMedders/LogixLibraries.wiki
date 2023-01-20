@@ -77,25 +77,25 @@ Finds the hyperbolic tangent of a complex number.
 ### Math_CxVAL
 
 ## Vector Math
-### Math_VABS
-### Math_VADD
-### Math_VANG
-### Math_VCPRO
-### Math_VDPRO
-### Math_VEQU
-### Math_VMOV
-### Math_VMULS
-### Math_VNEQ
-### Math_VNORM
-### Math_VNULL
-### Math_VORTH
-### Math_VPARA
-### Math_VREV
-### Math_VSQMAG
-### Math_VSUB
-### Math_VXANG
-### Math_VYANG
-### Math_VZANG
+### Math_VxABS
+### Math_VxADD
+### Math_VxANG
+### Math_VxCPRO
+### Math_VxDPRO
+### Math_VxEQU
+### Math_VxMOV
+### Math_VxMULS
+### Math_VxNEQ
+### Math_VxNORM
+### Math_VxNULL
+### Math_VxORTH
+### Math_VxPARA
+### Math_VxREV
+### Math_VxSQMAG
+### Math_VxSUB
+### Math_VxXANG
+### Math_VxYANG
+### Math_VxZANG
 
 ## Physical / Enviro Math
 ### Math_AtmosPressure
@@ -114,4 +114,4 @@ Finds the hyperbolic tangent of a complex number.
 
 ## Dependencies
 * UDT: ST_Math_Complex
-* UDT: ST_Math_Vector3D
+* UDT: ST_Math_Vxector3D
