@@ -14,4 +14,9 @@ Shown below are the tags used for instruction setup:
 
 ![MBTCP_ClientConfig](https://user-images.githubusercontent.com/122491027/214742765-61a34cda-04f8-4e74-9431-51029f146421.PNG)
 
+Shown below are various Message configurations:
+
+![MBTCP_ClientMsgCreate](https://user-images.githubusercontent.com/122491027/214744394-67ebd7db-deae-467b-965b-f6b946a3090d.PNG)
+
+
 # MBTCP_Server (coming soon)
