@@ -1,4 +1,5 @@
 # Overview
+This collection of diagnostic instructions align to their corresponding Common Industrial Protocol object.
 
 # Common Objects
 ## 0x01: Identity
