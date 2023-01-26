@@ -9,6 +9,4 @@ In contrast to Rockwell's AOI, this instruction:
 
 ![MBTCP_Client](https://user-images.githubusercontent.com/122491027/214741277-93b5cba4-1f69-430c-b898-f228bcc3396d.PNG)
 
-## MBTCP_Server
-Coming soon.
-## Dependencies
+## MBTCP_Server (coming soon)
