@@ -3,7 +3,7 @@ This collection of diagnostic instructions align to their corresponding Common I
 
 # Common Objects
 ## 0x01: Identity
-Enumerated by the UDT **ST_Sys_Identity**, containing the attributes:
+Enumerated by the UDT **ST_Sys_Identity**, containing the fields:
 * VendorID (UINT, attribute 1)
 * DeviceType (UINT, attribute 2)
 * ProductCode (UINT, attribute 3)
