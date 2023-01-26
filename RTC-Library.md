@@ -3,7 +3,7 @@
 Collection of utilities oriented towards precision timing.
 
 # RTC_PulseGen
-Generates precision pulses on configurable intervals without the drift introduced by timers.
+Generates precision pulses on configurable intervals without the drift that can be introduced by timers.
 
 ![RTC_PulseGen](https://user-images.githubusercontent.com/122491027/214749242-abe82312-ace4-4f86-8893-1002989297b7.PNG)
 
