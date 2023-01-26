@@ -11,6 +11,8 @@ Collection of Logix String functions.
 
 # Str_Size
 
+# Str_SizeAligned
+
 # Str_ToUpper
 
 # Str_ToLower
