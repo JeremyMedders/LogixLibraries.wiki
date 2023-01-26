@@ -28,66 +28,66 @@ Driver for the PowerFlex 525 family of drives.
 * **CmdSpeed** (REAL	B002: Current command frequency (Hz).	
 * **OutCurrent** (REAL	B003: Output current present at T1, T2 and T3 (A).	
 * **OutVoltage**	REAL		B004: Output voltage present at T1, T2 and T3 (V).	
-* DCBusVoltage	DINT	B005: Filtered DC bus voltage level of the drive (V).	
-* DriveStatus	DINT		B006: Present operating condition of the drive.	
-* Fault01Code	DINT	B007: Most recent fault code. Repetitive faults are only recorded once.	
-* Fault02Code	DINT		B008	
-* Fault03Code	DINT	B009	
-* ControlSource	DINT	B012: Active source of the Start Command and Frequency Command.	
-* ControlInStatus	DINT	B013: ControlInStatus (overlay).	
-* DigIn1	BOOL		State of digital input 1.	
-* DigIn2	BOOL		State of digital input 2.	
-* DigIn3	BOOL		State of digital input 3.	
-* DBTransistor	BOOL	State of the DB transistor.	
-* DigInStatus	DINT	B014: State of digital inputs 5-8 (overlay).	
-* DigIn5	BOOL	DigInStatus.0: State of digital input 5.	
-* DigIn6	BOOL	DigInStatus.1: State of digital input 6.	
-* DigIn7	BOOL	DigInStatus.2: State of digital input 7.	
-* DigIn8	BOOL	DigInStatus.3: State of digital input 8.	
-* OutRPM	DINT	B015: Current output speed (RPM).	
-* OutPercent	REAL	B016: Current output frequency (%). Scale is 0% at 0.00 Hz to 100% at MaxFrequency.	
-* OutPower	REAL	B017: Output power present at T1, T2 and T3 (kW).	
-* ElapsedRunTime	DINT	B019: Accumulated time drive is outputting power (10-hour increments).	
-* AveragePower	REAL	B020: Average power used by the motor since the last reset of the meters (kW).	
-* ElapsedkWh	REAL	B021: Accumulated output energy of the drive (kWh).	
-* ElapsedMWh	REAL	B022: Accumulated output energy of the drive (MWh).	
-* DriveTemperature	DINT	B027: Temperature of the drive heatsink (°C).	
-* ControlTemperature	DINT	B028: Temperature of the drive controller (°C).	
-* Firmware	DINT	B029: Current firmware version.	
-* MotorNPVoltage	ST_Dvc_ParamDINT	P031: Motor nameplate voltage (V).	
-* MotorNPFrequency	ST_Dvc_ParamDINT	P032: Motor nameplate frequency (Hz).	
-* MotorOLCurrent	ST_Dvc_ParamREAL	P033: Motor nameplate overload current (A).	
-* MotorNPFLA	ST_Dvc_ParamREAL	P034: Motor nameplate FLA (A).	
-* MotorNPPoles	ST_Dvc_ParamDINT	P035: Motor nameplate poles.	
-* MotorNPRPM	ST_Dvc_ParamDINT	P036: Motor nameplate speed (RPM).	
-* MotorNPPower	ST_Dvc_ParamREAL	P037: Motor nameplate power (kW).	
-* VoltageClass	ST_Dvc_ParamDINT	P038	
-* TorquePerfMode	ST_Dvc_ParamDINT	P039: Motor control mode. 0: V/Hz, 1: SVC (default), 2: Economize, 3: Vector, 4: PM Control, 5: SynchRM.	
-* AutoTune	ST_Dvc_ParamDINT	P040: Auto-tune mode. 0: Ready/Idle (default), 1: Static, 2: Rotate.	
-* AccelTime1	ST_Dvc_ParamREAL	P041: Time for the drive to accelerate from 0 Hz to Max Frequency (seconds).	
-* DecelTime1	ST_Dvc_ParamREAL	P042: Time for the drive to decelerate from  Max Frequency to 0 Hz (seconds).	
-* MinSpeed	ST_Dvc_ParamREAL	P043: Lowest frequency the drive outputs (Hz).	
-* MaxSpeed	ST_Dvc_ParamREAL	P044: Highest frequency the drive outputs (Hz).	
-* StopMode	ST_Dvc_ParamDINT	P045: Stopping mode used by the drive. 0: Ramp CF (default), 1: Coast CF, 2: DC Brake CF.	
-* StartSource1	ST_Dvc_ParamDINT	P046: Start source of the drive. 1: Keypad (default), 2: DigIn TrmBlk, 3: Serial/DSI, 5: EtherNet/IP (our default).	
-* SpeedSource1	ST_Dvc_ParamDINT	P047: Source of speed command for the drive. 1: Drive Pot (default), 2: Keypad Freq, 3: Serial/DSI, 5: 0-10V Input, 15: EtherNet/IP (our default).	
-* StartSource2	ST_Dvc_ParamDINT	P048: Start source of the drive. 1: Keypad, 2: DigIn TrmBlk (default), 3: Serial/DSI, 5: EtherNet/IP.	
-* SpeedSource2	ST_Dvc_ParamDINT	P049: Source of speed command for the drive. 1: Drive Pot, 2: Keypad Freq, 3: Serial/DSI, 5: 0-10V Input (default), 15: EtherNet/IP.	
-* StartSource3	ST_Dvc_ParamDINT	P050: Start source of the drive. 1: Keypad, 2: DigIn TrmBlk, 3: Serial/DSI, 5: EtherNet/IP (default).	
-* SpeedSource3	ST_Dvc_ParamDINT	P051: Source of speed command for the drive. 1: Drive Pot, 2: Keypad Freq, 3: Serial/DSI (default), 5: 0-10V Input, 15: EtherNet/IP.	
+* **DCBusVoltage**	DINT	B005: Filtered DC bus voltage level of the drive (V).	
+* **DriveStatus**	DINT		B006: Present operating condition of the drive.	
+* **Fault01Code**	DINT	B007: Most recent fault code. Repetitive faults are only recorded once.	
+* **Fault02Code**	DINT		B008	
+* **Fault03Code**	DINT	B009	
+* **ControlSource**	DINT	B012: Active source of the Start Command and Frequency Command.	
+* **ControlInStatus**	DINT	B013: ControlInStatus (overlay).	
+* **DigIn1**	BOOL		State of digital input 1.	
+* **DigIn2**	BOOL		State of digital input 2.	
+* **DigIn3**	BOOL		State of digital input 3.	
+* **DBTransistor**	BOOL	State of the DB transistor.	
+* **DigInStatus**	DINT	B014: State of digital inputs 5-8 (overlay).	
+* **DigIn5**	BOOL	DigInStatus.0: State of digital input 5.	
+* **DigIn6**	BOOL	DigInStatus.1: State of digital input 6.	
+* **DigIn7**	BOOL	DigInStatus.2: State of digital input 7.	
+* **DigIn8**	BOOL	DigInStatus.3: State of digital input 8.	
+* **OutRPM**	DINT	B015: Current output speed (RPM).	
+* **OutPercent**	REAL	B016: Current output frequency (%). Scale is 0% at 0.00 Hz to 100% at MaxFrequency.	
+* **OutPower**	REAL	B017: Output power present at T1, T2 and T3 (kW).	
+* **ElapsedRunTime**	DINT	B019: Accumulated time drive is outputting power (10-hour increments).	
+* **AveragePower**	REAL	B020: Average power used by the motor since the last reset of the meters (kW).	
+* **ElapsedkWh**	REAL	B021: Accumulated output energy of the drive (kWh).	
+* **ElapsedMWh**	REAL	B022: Accumulated output energy of the drive (MWh).	
+* **DriveTemperature**	DINT	B027: Temperature of the drive heatsink (°C).	
+* **ControlTemperature**	DINT	B028: Temperature of the drive controller (°C).	
+* **Firmware**	DINT	B029: Current firmware version.	
+* **MotorNPVoltage**	ST_Dvc_ParamDINT	P031: Motor nameplate voltage (V).	
+* **MotorNPFrequency**	ST_Dvc_ParamDINT	P032: Motor nameplate frequency (Hz).	
+* **MotorOLCurrent**	ST_Dvc_ParamREAL	P033: Motor nameplate overload current (A).	
+* **MotorNPFLA**	ST_Dvc_ParamREAL	P034: Motor nameplate FLA (A).	
+* **MotorNPPoles**	ST_Dvc_ParamDINT	P035: Motor nameplate poles.	
+* **MotorNPRPM**	ST_Dvc_ParamDINT	P036: Motor nameplate speed (RPM).	
+* **MotorNPPower**	ST_Dvc_ParamREAL	P037: Motor nameplate power (kW).	
+* **VoltageClass**	ST_Dvc_ParamDINT	P038	
+* **TorquePerfMode**	ST_Dvc_ParamDINT	P039: Motor control mode. 0: V/Hz, 1: SVC (default), 2: Economize, 3: Vector, 4: PM Control, 5: SynchRM.	
+* **AutoTune**	ST_Dvc_ParamDINT	P040: Auto-tune mode. 0: Ready/Idle (default), 1: Static, 2: Rotate.	
+* **AccelTime1**	ST_Dvc_ParamREAL	P041: Time for the drive to accelerate from 0 Hz to Max Frequency (seconds).	
+* **DecelTime1**	ST_Dvc_ParamREAL	P042: Time for the drive to decelerate from  Max Frequency to 0 Hz (seconds).	
+* **MinSpeed**	ST_Dvc_ParamREAL	P043: Lowest frequency the drive outputs (Hz).	
+* **MaxSpeed**	ST_Dvc_ParamREAL	P044: Highest frequency the drive outputs (Hz).	
+* **StopMode**	ST_Dvc_ParamDINT	P045: Stopping mode used by the drive. 0: Ramp CF (default), 1: Coast CF, 2: DC Brake CF.	
+* **StartSource1**	ST_Dvc_ParamDINT	P046: Start source of the drive. 1: Keypad (default), 2: DigIn TrmBlk, 3: Serial/DSI, 5: EtherNet/IP (our default).	
+* **SpeedSource1**	ST_Dvc_ParamDINT	P047: Source of speed command for the drive. 1: Drive Pot (default), 2: Keypad Freq, 3: Serial/DSI, 5: 0-10V Input, 15: EtherNet/IP (our default).	
+* **StartSource2**	ST_Dvc_ParamDINT	P048: Start source of the drive. 1: Keypad, 2: DigIn TrmBlk (default), 3: Serial/DSI, 5: EtherNet/IP.	
+* **SpeedSource2**	ST_Dvc_ParamDINT	P049: Source of speed command for the drive. 1: Drive Pot, 2: Keypad Freq, 3: Serial/DSI, 5: 0-10V Input (default), 15: EtherNet/IP.	
+* **StartSource3**	ST_Dvc_ParamDINT	P050: Start source of the drive. 1: Keypad, 2: DigIn TrmBlk, 3: Serial/DSI, 5: EtherNet/IP (default).	
+* **SpeedSource3**	ST_Dvc_ParamDINT	P051: Source of speed command for the drive. 1: Drive Pot, 2: Keypad Freq, 3: Serial/DSI (default), 5: 0-10V Input, 15: EtherNet/IP.	
 * ResetToDefaults	ST_Dvc_ParamDINT	P053: Used to issue a reset command to the drive. 0: None (default), 1: Basic only, 2: Factory, 3: Power params only, 4: Power cycle.	
-* DigIn2Mode	ST_Dvc_ParamDINT	T062: Programmable digital input.	
-* DigIn3Mode	ST_Dvc_ParamDINT	T063: Programmable digital input.	
-* Dig2WireTriggerMode	ST_Dvc_ParamDINT	T064: Trigger mode for DigIn2 and DigIn3 when 2-wire option is used as Start Source.	
-* DigIn5Mode	ST_Dvc_ParamDINT	T065: Programmable digital input.	
-* DigIn6Mode	ST_Dvc_ParamDINT	T066: Programmable digital input.	
-* DigIn7Mode	ST_Dvc_ParamDINT	T067: Programmable digital input.	
-* DigIn8Mode	ST_Dvc_ParamDINT	T068: Programmable digital input.	
-* Opto1Mode	ST_Dvc_ParamDINT	T069: Operation of OptoOut1.	
-* Opto1Level	ST_Dvc_ParamDINT	T070: On/Off point for OptoOut1.	
-* Opto2Mode	ST_Dvc_ParamDINT	T072: Operation of OptoOut2.	
-* Opto2Level	ST_Dvc_ParamDINT	T073: On/Off point for OptoOut2.	
-* OptoOutLogic	ST_Dvc_ParamDINT	T075: Logic mode (NC or NO) of the OptoOuts. 0: NO/NO (default), 1: NC/NO, 2: NO/NC, 3:NC/NC.	
+* **DigIn2Mode**	ST_Dvc_ParamDINT	T062: Programmable digital input.	
+* **DigIn3Mode**	ST_Dvc_ParamDINT	T063: Programmable digital input.	
+* **Dig2WireTriggerMode**	ST_Dvc_ParamDINT	T064: Trigger mode for DigIn2 and DigIn3 when 2-wire option is used as Start Source.	
+* **DigIn5Mode**	ST_Dvc_ParamDINT	T065: Programmable digital input.	
+* **DigIn6Mode**	ST_Dvc_ParamDINT	T066: Programmable digital input.	
+* **DigIn7Mode**	ST_Dvc_ParamDINT	T067: Programmable digital input.	
+* **DigIn8Mode**	ST_Dvc_ParamDINT	T068: Programmable digital input.	
+* **Opto1Mode**	ST_Dvc_ParamDINT	T069: Operation of OptoOut1.	
+* **Opto1Level**	ST_Dvc_ParamDINT	T070: On/Off point for OptoOut1.	
+* **Opto2Mode**	ST_Dvc_ParamDINT	T072: Operation of OptoOut2.	
+* **Opto2Level**	ST_Dvc_ParamDINT	T073: On/Off point for OptoOut2.	
+* **OptoOutLogic**	ST_Dvc_ParamDINT	T075: Logic mode (NC or NO) of the OptoOuts. 0: NO/NO (default), 1: NC/NO, 2: NO/NC, 3:NC/NC.	
 * Relay1Mode	ST_Dvc_ParamDINT	T076: Operation of Relay 1.	
 * Relay1Level	ST_Dvc_ParamDINT	T077: On/Off point for Relay1.	
 * Relay1OnTime	ST_Dvc_ParamREAL	T079: On-delay for Relay1 (seconds). Default: 0, Min: 0, Max: 600.	
