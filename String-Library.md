@@ -1,4 +1,5 @@
 # Overview
+Collection of Logix String functions.
 
 # Str_Capacity
 
