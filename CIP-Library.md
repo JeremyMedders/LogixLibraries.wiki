@@ -37,7 +37,7 @@ Enumerated by the UDT **ST_Sys_TCPIPInterface**:
 
 
 ## 0xF6: Ethernet Link
-
+Enumerated by the UDT **ST_Sys_EthernetLink**:
 * Speed	(UDINT, attribute 1)
 * Flags	(UDINT, attribute 2)
 * PhysicalAddress (USINT[6], attribute 3)
