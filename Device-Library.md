@@ -123,12 +123,12 @@ Driver for the PowerFlex 525 family of drives.
 * OutPowerFactor	REAL	D381: Angle in electrical degrees between motor voltage and motor current (deg).	Read Only
 * TorqueCurrent	REAL	D382: Motor torque current measured by the drive (A).	Read Only
 * PositionStatus	DINT	D387	Read Only
-* EncoderUnitsTraveled	REAL	Float	D388 / D389: Number of user-defined units traveled from home position.	Read Only
+* EncoderUnitsTraveled	REAL	D388 / D389: Number of user-defined units traveled from home position.	Read Only
 * DriveStatus2	DINT	D393: DriveStatus2 (overlay).	Read Only
 * Jogging	BOOL	DriveStatus2.0	Read Only
 * FluxBraking	BOOL	DriveStatus2.1	Read Only
 * MotorOverload	BOOL	DriveStatus2.2	Read Only
-* AutoResetCountdown	BOOL	Decimal	DriveStatus2.3	Read Only
+* AutoResetCountdown	BOOL	DriveStatus2.3	Read Only
 * DCBraking	BOOL	DriveStatus2.4	Read Only
 * AtFrequency	BOOL	DriveStatus2.5	Read Only
 * AutoTuning	BOOL	DriveStatus2.6	Read Only
@@ -155,70 +155,70 @@ ShearPin1Time	ST_Dvc_ParamREAL	A487: Continuous time the drive must be at or abo
 * LoadLossTime	ST_Dvc_ParamDINT	A491: Required time for the current to be below A490 before a Load Loss fault occurs (s). Default: 0, Min: 0, Max: 9999.	Read/Write
 * MaximumVoltage	ST_Dvc_ParamDINT	A534: Highest voltage the drive outputs.	Read/Write
 * MotorFeedbackType	ST_Dvc_ParamDINT	A535: Selects the encoder type.	Read/Write
-EncoderPPR	ST_Dvc_ParamDINT	A536: Encoder Pulses Per Revolution (PPR).	Read/Write
-EncoderPulseInScale	ST_Dvc_ParamDINT	A537: Scale factor/gain for the Pulse Input. Default: 64, Min: 0, Max: 20000.	Read/Write
-StartAtPowerUp	DINT	Decimal	A543: Enables drive start on power up without a Run command being cycled (maintained to 0).	Read/Write
-ReverseDisable	ST_Dvc_ParamDINT	A544: Enables/disables allowing direction of motor rotation to be changed. 0: Reverse enabled (default), 1: Reverse disabled.	Read/Write
-FlyingStart	ST_Dvc_ParamDINT	A545: Allows the drive to reconnect to a spinning motor at actual RPM. 0: Disabled (default), 1: Enabled.	Read/Write
-FlyingStartCurrentLimit	ST_Dvc_ParamDINT	A546: Used to determine when the drive has matched the motor frequency during flying start (%). Default: 65, Min: 30, Max: 200.	Read/Write
-Compensation	DINT	Decimal	A547: Correction options that may improve problems with motor instability. 0: Disabled, 1: Electrical (default), 2: Mechanical, 3: Both.	Read/Write
-PowerLossMode	ST_Dvc_ParamDINT	A548: Sets the reaction to a loss of input power. Default: 0 (Coast), 1: Decel.	Read/Write
-BusRegulatorEnable	DINT	Decimal	A550: Bus regulator options. 0: Disabled, 1: Enabled (default).	Read/Write
-FaultClear	ST_Dvc_ParamDINT	A551: Resets a fault and clears the fault queue. 0: None (default), 1: Reset fault, 2: Clear buffer.	Read Only
-ResetMeters	DINT	Decimal	A555: Resets the values stored in the parameters that track fault times and energy usage. 0: None, 1: Meters, 2: Time.	Read/Write
-EncoderCountsPerUnit	ST_Dvc_ParamDINT	A559: Number of encoder counts equal to one user-defined unit. Default: 4096, Min: 1, Max: 32000.	Read/Write
-SpeedRatio	ST_Dvc_ParamREAL	A572: Scales the drive speed command. Maintained to 1.0 by the instruction.	Read/Write
-FluxBrakingEnable	ST_Dvc_ParamDINT	A575: Flux braking options. 0: Disable (default), 1: Enable.	Read/Write
-PhaseLossLevel	ST_Dvc_ParamREAL	A576: Threshold level used to determine an output phase loss (%). Default: 0/4 (Induction/PM motors), Min: 0, Max: 100.	Read/Write
-Fault04Code	DINT	F604	Read Only
-Fault05Code	DINT	F605	Read Only
-Fault06Code	DINT	F606	Read Only
-Fault07Code	DINT	F607	Read Only
-Fault08Code	DINT	F608	Read Only
-Fault09Code	DINT	F609	Read Only
-Fault10Code	DINT	F610	Read Only
-Fault01Speed	REAL	F631	Read Only
-Fault02Speed	REAL	F632	Read Only
-Fault03Speed	REAL	F633	Read Only
-Fault04Speed	REAL	F634	Read Only
-Fault05Speed	REAL	F635	Read Only
-Fault06Speed	REAL	F636	Read Only
-Fault07Speed	REAL	F637	Read Only
-Fault08Speed	REAL	F638	Read Only
-Fault09Speed	REAL	F639	Read Only
-Fault10Speed	REAL	F640	Read Only
-Fault01Current	REAL	F641	Read Only
-Fault02Current	REAL	F642	Read Only
-Fault03Current	REAL	F643	Read Only
-Fault04Current	REAL	F644	Read Only
-Fault05Current	REAL	F645	Read Only
-Fault06Current	REAL	F646	Read Only
-Fault07Current	REAL	F647	Read Only
-Fault08Current	REAL	F648	Read Only
-Fault09Current	REAL	F649	Read Only
-Fault10Current	REAL	F650	Read Only
-Fault01BusVoltage	DINT	F651	Read Only
-Fault02BusVoltage	DINT	F652	Read Only
-Fault03BusVoltage	DINT	F653	Read Only
-Fault04BusVoltage	DINT	F654	Read Only
-Fault05BusVoltage	DINT	F655	Read Only
-Fault06BusVoltage	DINT	F656	Read Only
-Fault07BusVoltage	DINT	F657	Read Only
-Fault08BusVoltage	DINT	F658	Read Only
-Fault09BusVoltage	DINT	F659	Read Only
-Fault10BusVoltage	DINT	F660	Read Only
-IPAddr1	DINT	Decimal	F693: IP address octet 1.	Read Only
-IPAddr2	DINT	Decimal	F694: IP address octet 2.	Read Only
-IPAddr3	DINT	Decimal	F695: IP address octet 3.	Read Only
-IPAddr4	DINT	Decimal	F696: IP address octet 4.	Read Only
-IPMask1	DINT	Decimal	F697: IP mask octet 1.	Read Only
-IPMask2	DINT	Decimal	F698: IP mask octet 2.	Read Only
-IPMask3	DINT	Decimal	F699: IP mask octet 3.	Read Only
-IPMask4	DINT	Decimal	F700: IP mask octet 4.	Read Only
-IPGateway1	DINT	Decimal	F701: IP gateway octet 1.	Read Only
-IPGateway2	DINT	Decimal	F702: IP gateway octet 2.	Read Only
-IPGateway3	DINT	Decimal	F703: IP gateway octet 3.	Read Only
-IPGateway4	DINT	Decimal	F704: IP gateway octet 4.	Read Only
+* EncoderPPR	ST_Dvc_ParamDINT	A536: Encoder Pulses Per Revolution (PPR).	Read/Write
+* EncoderPulseInScale	ST_Dvc_ParamDINT	A537: Scale factor/gain for the Pulse Input. Default: 64, Min: 0, Max: 20000.	Read/Write
+* StartAtPowerUp	DINT	Decimal	A543: Enables drive start on power up without a Run command being cycled (maintained to 0).	Read/Write
+* ReverseDisable	ST_Dvc_ParamDINT	A544: Enables/disables allowing direction of motor rotation to be changed. 0: Reverse enabled (default), 1: Reverse disabled.	Read/Write
+* FlyingStart	ST_Dvc_ParamDINT	A545: Allows the drive to reconnect to a spinning motor at actual RPM. 0: Disabled (default), 1: Enabled.	Read/Write
+* FlyingStartCurrentLimit	ST_Dvc_ParamDINT	A546: Used to determine when the drive has matched the motor frequency during flying start (%). Default: 65, Min: 30, Max: 200.	Read/Write
+* Compensation	DINT	Decimal	A547: Correction options that may improve problems with motor instability. 0: Disabled, 1: Electrical (default), 2: Mechanical, 3: Both.	Read/Write
+* PowerLossMode	ST_Dvc_ParamDINT	A548: Sets the reaction to a loss of input power. Default: 0 (Coast), 1: Decel.	Read/Write
+* BusRegulatorEnable	DINT	Decimal	A550: Bus regulator options. 0: Disabled, 1: Enabled (default).	Read/Write
+* FaultClear	ST_Dvc_ParamDINT	A551: Resets a fault and clears the fault queue. 0: None (default), 1: Reset fault, 2: Clear buffer.	Read Only
+* ResetMeters	DINT	Decimal	A555: Resets the values stored in the parameters that track fault times and energy usage. 0: None, 1: Meters, 2: Time.	Read/Write
+* EncoderCountsPerUnit	ST_Dvc_ParamDINT	A559: Number of encoder counts equal to one user-defined unit. Default: 4096, Min: 1, Max: 32000.	Read/Write
+* SpeedRatio	ST_Dvc_ParamREAL	A572: Scales the drive speed command. Maintained to 1.0 by the instruction.	Read/Write
+* FluxBrakingEnable	ST_Dvc_ParamDINT	A575: Flux braking options. 0: Disable (default), 1: Enable.	Read/Write
+* PhaseLossLevel	ST_Dvc_ParamREAL	A576: Threshold level used to determine an output phase loss (%). Default: 0/4 (Induction/PM motors), Min: 0, Max: 100.	Read/Write
+* Fault04Code	DINT	F604	Read Only
+* Fault05Code	DINT	F605	Read Only
+* Fault06Code	DINT	F606	Read Only
+* Fault07Code	DINT	F607	Read Only
+* Fault08Code	DINT	F608	Read Only
+* Fault09Code	DINT	F609	Read Only
+* Fault10Code	DINT	F610	Read Only
+* Fault01Speed	REAL	F631	Read Only
+* Fault02Speed	REAL	F632	Read Only
+* Fault03Speed	REAL	F633	Read Only
+* Fault04Speed	REAL	F634	Read Only
+* Fault05Speed	REAL	F635	Read Only
+* Fault06Speed	REAL	F636	Read Only
+* Fault07Speed	REAL	F637	Read Only
+* Fault08Speed	REAL	F638	Read Only
+* Fault09Speed	REAL	F639	Read Only
+* Fault10Speed	REAL	F640	Read Only
+* Fault01Current	REAL	F641	Read Only
+* Fault02Current	REAL	F642	Read Only
+* Fault03Current	REAL	F643	Read Only
+* Fault04Current	REAL	F644	Read Only
+* Fault05Current	REAL	F645	Read Only
+* Fault06Current	REAL	F646	Read Only
+* Fault07Current	REAL	F647	Read Only
+* Fault08Current	REAL	F648	Read Only
+* Fault09Current	REAL	F649	Read Only
+* Fault10Current	REAL	F650	Read Only
+* Fault01BusVoltage	DINT	F651	Read Only
+* Fault02BusVoltage	DINT	F652	Read Only
+* Fault03BusVoltage	DINT	F653	Read Only
+* Fault04BusVoltage	DINT	F654	Read Only
+* Fault05BusVoltage	DINT	F655	Read Only
+* Fault06BusVoltage	DINT	F656	Read Only
+* Fault07BusVoltage	DINT	F657	Read Only
+* Fault08BusVoltage	DINT	F658	Read Only
+* Fault09BusVoltage	DINT	F659	Read Only
+* Fault10BusVoltage	DINT	F660	Read Only
+* IPAddr1	DINT	F693: IP address octet 1.	Read Only
+* IPAddr2	DINT	F694: IP address octet 2.	Read Only
+* IPAddr3	DINT	F695: IP address octet 3.	Read Only
+* IPAddr4	DINT	F696: IP address octet 4.	Read Only
+* IPMask1	DINT	F697: IP mask octet 1.	Read Only
+* IPMask2	DINT	F698: IP mask octet 2.	Read Only
+* IPMask3	DINT	F699: IP mask octet 3.	Read Only
+* IPMask4	DINT	F700: IP mask octet 4.	Read Only
+* IPGateway1	DINT	F701: IP gateway octet 1.	Read Only
+* IPGateway2	DINT	F702: IP gateway octet 2.	Read Only
+* IPGateway3	DINT	F703: IP gateway octet 3.	Read Only
+* IPGateway4	DINT	F704: IP gateway octet 4.	Read Only
 
 # Dvc_PF755
 
