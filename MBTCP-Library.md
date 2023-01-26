@@ -2,7 +2,7 @@
 This collection of instructions implement Modbus TCP communication handlers.
 
 # MBTCP_Client
-AOI that implements a simple Modbus TCP client. A sample program is provided in the same source directory.
+AOI that implements a simple Modbus TCP client (sample program provided in the same source directory).
 
 In contrast to Rockwell's AOI, this instruction:
 * supports a variable number of transactions to fit your application's needs.
