@@ -1,20 +1,6 @@
 # Overview
 
-# Dvc_PF525
-Driver for the PowerFlex 525 family of drives.
-* Manages device parameters in programmable code.
-## ST_Dvc_PF525
-## ST_Dvc_PF525_I
-## ST_Dvc_PF525_O
-## ST_Dvc_PF525_P
-
-# Dvc_PF755
-
-## Vendors
-
-## Devices
-
-## Hardware Types
+# Hardware Types
 * Analog Input
 * Analog Output
 * Burner
@@ -30,5 +16,20 @@ Driver for the PowerFlex 525 family of drives.
 * Valve
 * Variable Speed Drive
 * Weigh Scale
+
+# Dvc_PF525
+Driver for the PowerFlex 525 family of drives.
+* Manages device parameters in programmable code.
+## ST_Dvc_PF525
+## ST_Dvc_PF525_I
+## ST_Dvc_PF525_O
+## ST_Dvc_PF525_P
+
+# Dvc_PF755
+
+## Vendors
+
+## Devices
+
 
 ## Dependencies
