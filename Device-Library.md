@@ -24,20 +24,20 @@ Driver for the PowerFlex 525 family of drives.
 ## ST_Dvc_PF525_I
 ## ST_Dvc_PF525_O
 ## ST_Dvc_PF525_P
-OutSpeed	REAL	Float	B001: Output frequency present at T1, T2 and T3 (Hz).	Read Only
-CmdSpeed	REAL	Float	B002: Current command frequency (Hz).	Read Only
-OutCurrent	REAL	Float	B003: Output current present at T1, T2 and T3 (A).	Read Only
-OutVoltage	REAL	Float	B004: Output voltage present at T1, T2 and T3 (V).	Read Only
-DCBusVoltage	DINT	Decimal	B005: Filtered DC bus voltage level of the drive (V).	Read Only
-DriveStatus	DINT	Decimal	B006: Present operating condition of the drive.	Read Only
-Fault01Code	DINT	Decimal	B007: Most recent fault code. Repetitive faults are only recorded once.	Read Only
-Fault02Code	DINT	Decimal	B008	Read Only
-Fault03Code	DINT	Decimal	B009	Read Only
-ControlSource	DINT	Decimal	B012: Active source of the Start Command and Frequency Command.	Read Only
-ControlInStatus	DINT	Decimal	B013: ControlInStatus (overlay).	Read Only
-DigIn1	BOOL	Decimal	State of digital input 1.	Read Only
-DigIn2	BOOL	Decimal	State of digital input 2.	Read Only
-DigIn3	BOOL	Decimal	State of digital input 3.	Read Only
+OutSpeed (REAL	B001: Output frequency present at T1, T2 and T3 (Hz).	Read Only)
+CmdSpeed (REAL	B002: Current command frequency (Hz).	Read Only
+OutCurrent (REAL	B003: Output current present at T1, T2 and T3 (A).	Read Only
+OutVoltage	REAL		B004: Output voltage present at T1, T2 and T3 (V).	Read Only
+DCBusVoltage	DINT	B005: Filtered DC bus voltage level of the drive (V).	Read Only
+DriveStatus	DINT		B006: Present operating condition of the drive.	Read Only
+Fault01Code	DINT	B007: Most recent fault code. Repetitive faults are only recorded once.	Read Only
+Fault02Code	DINT		B008	Read Only
+Fault03Code	DINT	B009	Read Only
+ControlSource	DINT	B012: Active source of the Start Command and Frequency Command.	Read Only
+ControlInStatus	DINT	B013: ControlInStatus (overlay).	Read Only
+DigIn1	BOOL		State of digital input 1.	Read Only
+DigIn2	BOOL		State of digital input 2.	Read Only
+DigIn3	BOOL		State of digital input 3.	Read Only
 DBTransistor	BOOL	Decimal	State of the DB transistor.	Read Only
 DigInStatus	DINT	Decimal	B014: State of digital inputs 5-8 (overlay).	Read Only
 DigIn5	BOOL	Decimal	DigInStatus.0: State of digital input 5.	Read Only
