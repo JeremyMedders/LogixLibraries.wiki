@@ -24,10 +24,10 @@ Driver for the PowerFlex 525 family of drives.
 ## ST_Dvc_PF525_I
 ## ST_Dvc_PF525_O
 ## ST_Dvc_PF525_P
-* OutSpeed (REAL	B001: Output frequency present at T1, T2 and T3 (Hz).	)
-* CmdSpeed (REAL	B002: Current command frequency (Hz).	
-* OutCurrent (REAL	B003: Output current present at T1, T2 and T3 (A).	
-* OutVoltage	REAL		B004: Output voltage present at T1, T2 and T3 (V).	
+* **OutSpeed** (REAL	B001: Output frequency present at T1, T2 and T3 (Hz).	)
+* **CmdSpeed** (REAL	B002: Current command frequency (Hz).	
+* **OutCurrent** (REAL	B003: Output current present at T1, T2 and T3 (A).	
+* **OutVoltage**	REAL		B004: Output voltage present at T1, T2 and T3 (V).	
 * DCBusVoltage	DINT	B005: Filtered DC bus voltage level of the drive (V).	
 * DriveStatus	DINT		B006: Present operating condition of the drive.	
 * Fault01Code	DINT	B007: Most recent fault code. Repetitive faults are only recorded once.	
