@@ -10,10 +10,18 @@ Converts an IPV4 address to a string.
 # Num_IPMACtoStr
 
 # Num_DINTtoHex
+Forms a hexadecimal string from a DINT.
 # Num_INTtoHex
+Forms a hexadecimal string from an INT.
 # Num_LINTtoHex
+Forms a hexadecimal string from a LINT.
 # Num_SINTtoHex
+Forms a hexadecimal string from a SINT.
 # Num_UDINTtoHex
+Forms a hexadecimal string from a UDINT.
 # Num_UINTtoHex
+Forms a hexadecimal string from a UINT.
 # Num_ULINTtoHex
+Forms a hexadecimal string from a ULINT.
 # Num_USINTtoHex
+Forms a hexadecimal string from a USINT.
