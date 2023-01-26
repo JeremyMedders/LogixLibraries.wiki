@@ -3,6 +3,9 @@
 # Dvc_PF525
 
 ## ST_Dvc_PF525
+## ST_Dvc_PF525_I
+## ST_Dvc_PF525_O
+## ST_Dvc_PF525_P
 
 # Dvc_PF755
 
