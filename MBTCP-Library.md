@@ -1,6 +1,6 @@
 # Overview
 
-## MBTCP_Client
+# MBTCP_Client
 AOI that implements a simple Modbus TCP client.
 
 In contrast to Rockwell's AOI, this instruction:
@@ -9,4 +9,4 @@ In contrast to Rockwell's AOI, this instruction:
 
 ![MBTCP_Client](https://user-images.githubusercontent.com/122491027/214741277-93b5cba4-1f69-430c-b898-f228bcc3396d.PNG)
 
-## MBTCP_Server (coming soon)
+# MBTCP_Server (coming soon)
