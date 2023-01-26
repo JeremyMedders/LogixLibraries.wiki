@@ -1,7 +1,8 @@
 # Overview
 
 # Dvc_PF525
-
+Driver for the PowerFlex 525 family of drives.
+* Manages device parameters in programmable code.
 ## ST_Dvc_PF525
 ## ST_Dvc_PF525_I
 ## ST_Dvc_PF525_O
