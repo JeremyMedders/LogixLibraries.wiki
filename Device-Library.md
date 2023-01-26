@@ -24,82 +24,82 @@ Driver for the PowerFlex 525 family of drives.
 ## ST_Dvc_PF525_I
 ## ST_Dvc_PF525_O
 ## ST_Dvc_PF525_P
-OutSpeed (REAL	B001: Output frequency present at T1, T2 and T3 (Hz).	Read Only)
-CmdSpeed (REAL	B002: Current command frequency (Hz).	Read Only
-OutCurrent (REAL	B003: Output current present at T1, T2 and T3 (A).	Read Only
-OutVoltage	REAL		B004: Output voltage present at T1, T2 and T3 (V).	Read Only
-DCBusVoltage	DINT	B005: Filtered DC bus voltage level of the drive (V).	Read Only
-DriveStatus	DINT		B006: Present operating condition of the drive.	Read Only
-Fault01Code	DINT	B007: Most recent fault code. Repetitive faults are only recorded once.	Read Only
-Fault02Code	DINT		B008	Read Only
-Fault03Code	DINT	B009	Read Only
-ControlSource	DINT	B012: Active source of the Start Command and Frequency Command.	Read Only
-ControlInStatus	DINT	B013: ControlInStatus (overlay).	Read Only
-DigIn1	BOOL		State of digital input 1.	Read Only
-DigIn2	BOOL		State of digital input 2.	Read Only
-DigIn3	BOOL		State of digital input 3.	Read Only
-DBTransistor	BOOL	Decimal	State of the DB transistor.	Read Only
-DigInStatus	DINT	Decimal	B014: State of digital inputs 5-8 (overlay).	Read Only
-DigIn5	BOOL	Decimal	DigInStatus.0: State of digital input 5.	Read Only
-DigIn6	BOOL	Decimal	DigInStatus.1: State of digital input 6.	Read Only
-DigIn7	BOOL	Decimal	DigInStatus.2: State of digital input 7.	Read Only
-DigIn8	BOOL	Decimal	DigInStatus.3: State of digital input 8.	Read Only
-OutRPM	DINT	Decimal	B015: Current output speed (RPM).	Read Only
-OutPercent	REAL	Float	B016: Current output frequency (%). Scale is 0% at 0.00 Hz to 100% at MaxFrequency.	Read Only
-OutPower	REAL	Float	B017: Output power present at T1, T2 and T3 (kW).	Read Only
-ElapsedRunTime	DINT	Decimal	B019: Accumulated time drive is outputting power (10-hour increments).	Read Only
-AveragePower	REAL	Float	B020: Average power used by the motor since the last reset of the meters (kW).	Read Only
-ElapsedkWh	REAL	Float	B021: Accumulated output energy of the drive (kWh).	Read Only
-ElapsedMWh	REAL	Float	B022: Accumulated output energy of the drive (MWh).	Read Only
-DriveTemperature	DINT	Decimal	B027: Temperature of the drive heatsink (°C).	Read Only
-ControlTemperature	DINT	Decimal	B028: Temperature of the drive controller (°C).	Read Only
-Firmware	DINT	Decimal	B029: Current firmware version.	Read Only
-MotorNPVoltage	ST_Dvc_ParamDINT	NullType	P031: Motor nameplate voltage (V).	Read/Write
-MotorNPFrequency	ST_Dvc_ParamDINT	NullType	P032: Motor nameplate frequency (Hz).	Read/Write
-MotorOLCurrent	ST_Dvc_ParamREAL	NullType	P033: Motor nameplate overload current (A).	Read/Write
-MotorNPFLA	ST_Dvc_ParamREAL	NullType	P034: Motor nameplate FLA (A).	Read/Write
-MotorNPPoles	ST_Dvc_ParamDINT	NullType	P035: Motor nameplate poles.	Read/Write
-MotorNPRPM	ST_Dvc_ParamDINT	NullType	P036: Motor nameplate speed (RPM).	Read/Write
-MotorNPPower	ST_Dvc_ParamREAL	NullType	P037: Motor nameplate power (kW).	Read/Write
-VoltageClass	ST_Dvc_ParamDINT	NullType	P038	Read/Write
-TorquePerfMode	ST_Dvc_ParamDINT	NullType	P039: Motor control mode. 0: V/Hz, 1: SVC (default), 2: Economize, 3: Vector, 4: PM Control, 5: SynchRM.	Read/Write
-AutoTune	ST_Dvc_ParamDINT	NullType	P040: Auto-tune mode. 0: Ready/Idle (default), 1: Static, 2: Rotate.	Read Only
-AccelTime1	ST_Dvc_ParamREAL	NullType	P041: Time for the drive to accelerate from 0 Hz to Max Frequency (seconds).	Read/Write
-DecelTime1	ST_Dvc_ParamREAL	NullType	P042: Time for the drive to decelerate from  Max Frequency to 0 Hz (seconds).	Read/Write
-MinSpeed	ST_Dvc_ParamREAL	NullType	P043: Lowest frequency the drive outputs (Hz).	Read/Write
-MaxSpeed	ST_Dvc_ParamREAL	NullType	P044: Highest frequency the drive outputs (Hz).	Read/Write
-StopMode	ST_Dvc_ParamDINT	NullType	P045: Stopping mode used by the drive. 0: Ramp CF (default), 1: Coast CF, 2: DC Brake CF.	Read/Write
-StartSource1	ST_Dvc_ParamDINT	NullType	P046: Start source of the drive. 1: Keypad (default), 2: DigIn TrmBlk, 3: Serial/DSI, 5: EtherNet/IP (our default).	Read/Write
-SpeedSource1	ST_Dvc_ParamDINT	NullType	P047: Source of speed command for the drive. 1: Drive Pot (default), 2: Keypad Freq, 3: Serial/DSI, 5: 0-10V Input, 15: EtherNet/IP (our default).	Read/Write
-StartSource2	ST_Dvc_ParamDINT	NullType	P048: Start source of the drive. 1: Keypad, 2: DigIn TrmBlk (default), 3: Serial/DSI, 5: EtherNet/IP.	Read/Write
-SpeedSource2	ST_Dvc_ParamDINT	NullType	P049: Source of speed command for the drive. 1: Drive Pot, 2: Keypad Freq, 3: Serial/DSI, 5: 0-10V Input (default), 15: EtherNet/IP.	Read/Write
-StartSource3	ST_Dvc_ParamDINT	NullType	P050: Start source of the drive. 1: Keypad, 2: DigIn TrmBlk, 3: Serial/DSI, 5: EtherNet/IP (default).	Read/Write
-SpeedSource3	ST_Dvc_ParamDINT	NullType	P051: Source of speed command for the drive. 1: Drive Pot, 2: Keypad Freq, 3: Serial/DSI (default), 5: 0-10V Input, 15: EtherNet/IP.	Read/Write
-ResetToDefaults	ST_Dvc_ParamDINT	NullType	P053: Used to issue a reset command to the drive. 0: None (default), 1: Basic only, 2: Factory, 3: Power params only, 4: Power cycle.	Read Only
-DigIn2Mode	ST_Dvc_ParamDINT	NullType	T062: Programmable digital input.	Read/Write
-DigIn3Mode	ST_Dvc_ParamDINT	NullType	T063: Programmable digital input.	Read/Write
-Dig2WireTriggerMode	ST_Dvc_ParamDINT	NullType	T064: Trigger mode for DigIn2 and DigIn3 when 2-wire option is used as Start Source.	Read/Write
-DigIn5Mode	ST_Dvc_ParamDINT	NullType	T065: Programmable digital input.	Read/Write
-DigIn6Mode	ST_Dvc_ParamDINT	NullType	T066: Programmable digital input.	Read/Write
-DigIn7Mode	ST_Dvc_ParamDINT	NullType	T067: Programmable digital input.	Read/Write
-DigIn8Mode	ST_Dvc_ParamDINT	NullType	T068: Programmable digital input.	Read/Write
-Opto1Mode	ST_Dvc_ParamDINT	NullType	T069: Operation of OptoOut1.	Read/Write
-Opto1Level	ST_Dvc_ParamDINT	NullType	T070: On/Off point for OptoOut1.	Read/Write
-Opto2Mode	ST_Dvc_ParamDINT	NullType	T072: Operation of OptoOut2.	Read/Write
-Opto2Level	ST_Dvc_ParamDINT	NullType	T073: On/Off point for OptoOut2.	Read/Write
-OptoOutLogic	ST_Dvc_ParamDINT	NullType	T075: Logic mode (NC or NO) of the OptoOuts. 0: NO/NO (default), 1: NC/NO, 2: NO/NC, 3:NC/NC.	Read/Write
-Relay1Mode	ST_Dvc_ParamDINT	NullType	T076: Operation of Relay 1.	Read/Write
-Relay1Level	ST_Dvc_ParamDINT	NullType	T077: On/Off point for Relay1.	Read/Write
-Relay1OnTime	ST_Dvc_ParamREAL	NullType	T079: On-delay for Relay1 (seconds). Default: 0, Min: 0, Max: 600.	Read/Write
-Relay1OffTime	ST_Dvc_ParamREAL	NullType	T080: Off-delay for Relay1 (seconds). Default: 0, Min: 0, Max: 600.	Read/Write
-Relay2Mode	ST_Dvc_ParamDINT	NullType	T081: Operation of Relay 2.	Read/Write
-Relay2Level	ST_Dvc_ParamDINT	NullType	T082: On/Off point for Relay2.	Read/Write
-Relay2OnTime	ST_Dvc_ParamREAL	NullType	T084: On-delay for Relay2 (seconds). Default: 0, Min: 0, Max: 600.	Read/Write
-Relay2OffTime	ST_Dvc_ParamREAL	NullType	T085: Off-delay for Relay2 (seconds). Default: 0, Min: 0, Max: 600.	Read/Write
-AnalogOutMode	ST_Dvc_ParamDINT	NullType	T088: Analog output mode. 0: OutFreq 0-10V (default), 6: Setpoint 0-10V, 14: Setpoint 0-20mA, 22: Setpoint 4-20mA.	Read/Write
-AnalogOutLevel	ST_Dvc_ParamREAL	NullType	T090: Setpoint analog out (%). Default: 0, Min: 0, Max 100.	Read/Write
-AnalogInFilter	ST_Dvc_ParamDINT	NullType	T099	Read/Write
-SafetyOpenFaultDisable	ST_Dvc_ParamDINT	NullType	T105: Fault behavior when either safety input is de-energied. 0: Enable (default), 1: Disable (our default).	Read/Write
+* OutSpeed (REAL	B001: Output frequency present at T1, T2 and T3 (Hz).	Read Only)
+* CmdSpeed (REAL	B002: Current command frequency (Hz).	Read Only
+* OutCurrent (REAL	B003: Output current present at T1, T2 and T3 (A).	Read Only
+* OutVoltage	REAL		B004: Output voltage present at T1, T2 and T3 (V).	Read Only
+* DCBusVoltage	DINT	B005: Filtered DC bus voltage level of the drive (V).	Read Only
+* DriveStatus	DINT		B006: Present operating condition of the drive.	Read Only
+* Fault01Code	DINT	B007: Most recent fault code. Repetitive faults are only recorded once.	Read Only
+* Fault02Code	DINT		B008	Read Only
+* Fault03Code	DINT	B009	Read Only
+* ControlSource	DINT	B012: Active source of the Start Command and Frequency Command.	Read Only
+* ControlInStatus	DINT	B013: ControlInStatus (overlay).	Read Only
+* DigIn1	BOOL		State of digital input 1.	Read Only
+* DigIn2	BOOL		State of digital input 2.	Read Only
+* DigIn3	BOOL		State of digital input 3.	Read Only
+* DBTransistor	BOOL	Decimal	State of the DB transistor.	Read Only
+* DigInStatus	DINT	Decimal	B014: State of digital inputs 5-8 (overlay).	Read Only
+* DigIn5	BOOL	Decimal	DigInStatus.0: State of digital input 5.	Read Only
+* DigIn6	BOOL	Decimal	DigInStatus.1: State of digital input 6.	Read Only
+* DigIn7	BOOL	Decimal	DigInStatus.2: State of digital input 7.	Read Only
+* DigIn8	BOOL	Decimal	DigInStatus.3: State of digital input 8.	Read Only
+* OutRPM	DINT	Decimal	B015: Current output speed (RPM).	Read Only
+* OutPercent	REAL	Float	B016: Current output frequency (%). Scale is 0% at 0.00 Hz to 100% at MaxFrequency.	Read Only
+* OutPower	REAL	Float	B017: Output power present at T1, T2 and T3 (kW).	Read Only
+* ElapsedRunTime	DINT	Decimal	B019: Accumulated time drive is outputting power (10-hour increments).	Read Only
+* AveragePower	REAL	Float	B020: Average power used by the motor since the last reset of the meters (kW).	Read Only
+* ElapsedkWh	REAL	Float	B021: Accumulated output energy of the drive (kWh).	Read Only
+* ElapsedMWh	REAL	Float	B022: Accumulated output energy of the drive (MWh).	Read Only
+* DriveTemperature	DINT	Decimal	B027: Temperature of the drive heatsink (°C).	Read Only
+* ControlTemperature	DINT	Decimal	B028: Temperature of the drive controller (°C).	Read Only
+* Firmware	DINT	Decimal	B029: Current firmware version.	Read Only
+* MotorNPVoltage	ST_Dvc_ParamDINT	NullType	P031: Motor nameplate voltage (V).	Read/Write
+* MotorNPFrequency	ST_Dvc_ParamDINT	NullType	P032: Motor nameplate frequency (Hz).	Read/Write
+* MotorOLCurrent	ST_Dvc_ParamREAL	NullType	P033: Motor nameplate overload current (A).	Read/Write
+* MotorNPFLA	ST_Dvc_ParamREAL	NullType	P034: Motor nameplate FLA (A).	Read/Write
+* MotorNPPoles	ST_Dvc_ParamDINT	NullType	P035: Motor nameplate poles.	Read/Write
+* MotorNPRPM	ST_Dvc_ParamDINT	NullType	P036: Motor nameplate speed (RPM).	Read/Write
+* MotorNPPower	ST_Dvc_ParamREAL	NullType	P037: Motor nameplate power (kW).	Read/Write
+* VoltageClass	ST_Dvc_ParamDINT	NullType	P038	Read/Write
+* TorquePerfMode	ST_Dvc_ParamDINT	NullType	P039: Motor control mode. 0: V/Hz, 1: SVC (default), 2: Economize, 3: Vector, 4: PM Control, 5: SynchRM.	Read/Write
+* AutoTune	ST_Dvc_ParamDINT	NullType	P040: Auto-tune mode. 0: Ready/Idle (default), 1: Static, 2: Rotate.	Read Only
+* AccelTime1	ST_Dvc_ParamREAL	NullType	P041: Time for the drive to accelerate from 0 Hz to Max Frequency (seconds).	Read/Write
+* DecelTime1	ST_Dvc_ParamREAL	NullType	P042: Time for the drive to decelerate from  Max Frequency to 0 Hz (seconds).	Read/Write
+* MinSpeed	ST_Dvc_ParamREAL	NullType	P043: Lowest frequency the drive outputs (Hz).	Read/Write
+* MaxSpeed	ST_Dvc_ParamREAL	NullType	P044: Highest frequency the drive outputs (Hz).	Read/Write
+* StopMode	ST_Dvc_ParamDINT	NullType	P045: Stopping mode used by the drive. 0: Ramp CF (default), 1: Coast CF, 2: DC Brake CF.	Read/Write
+* StartSource1	ST_Dvc_ParamDINT	NullType	P046: Start source of the drive. 1: Keypad (default), 2: DigIn TrmBlk, 3: Serial/DSI, 5: EtherNet/IP (our default).	Read/Write
+* SpeedSource1	ST_Dvc_ParamDINT	NullType	P047: Source of speed command for the drive. 1: Drive Pot (default), 2: Keypad Freq, 3: Serial/DSI, 5: 0-10V Input, 15: EtherNet/IP (our default).	Read/Write
+* StartSource2	ST_Dvc_ParamDINT	NullType	P048: Start source of the drive. 1: Keypad, 2: DigIn TrmBlk (default), 3: Serial/DSI, 5: EtherNet/IP.	Read/Write
+* SpeedSource2	ST_Dvc_ParamDINT	NullType	P049: Source of speed command for the drive. 1: Drive Pot, 2: Keypad Freq, 3: Serial/DSI, 5: 0-10V Input (default), 15: EtherNet/IP.	Read/Write
+* StartSource3	ST_Dvc_ParamDINT	NullType	P050: Start source of the drive. 1: Keypad, 2: DigIn TrmBlk, 3: Serial/DSI, 5: EtherNet/IP (default).	Read/Write
+* SpeedSource3	ST_Dvc_ParamDINT	NullType	P051: Source of speed command for the drive. 1: Drive Pot, 2: Keypad Freq, 3: Serial/DSI (default), 5: 0-10V Input, 15: EtherNet/IP.	Read/Write
+* ResetToDefaults	ST_Dvc_ParamDINT	NullType	P053: Used to issue a reset command to the drive. 0: None (default), 1: Basic only, 2: Factory, 3: Power params only, 4: Power cycle.	Read Only
+* DigIn2Mode	ST_Dvc_ParamDINT	NullType	T062: Programmable digital input.	Read/Write
+* DigIn3Mode	ST_Dvc_ParamDINT	NullType	T063: Programmable digital input.	Read/Write
+* Dig2WireTriggerMode	ST_Dvc_ParamDINT	NullType	T064: Trigger mode for DigIn2 and DigIn3 when 2-wire option is used as Start Source.	Read/Write
+* DigIn5Mode	ST_Dvc_ParamDINT	NullType	T065: Programmable digital input.	Read/Write
+* DigIn6Mode	ST_Dvc_ParamDINT	NullType	T066: Programmable digital input.	Read/Write
+* DigIn7Mode	ST_Dvc_ParamDINT	NullType	T067: Programmable digital input.	Read/Write
+* DigIn8Mode	ST_Dvc_ParamDINT	NullType	T068: Programmable digital input.	Read/Write
+* Opto1Mode	ST_Dvc_ParamDINT	NullType	T069: Operation of OptoOut1.	Read/Write
+* Opto1Level	ST_Dvc_ParamDINT	NullType	T070: On/Off point for OptoOut1.	Read/Write
+* Opto2Mode	ST_Dvc_ParamDINT	NullType	T072: Operation of OptoOut2.	Read/Write
+* Opto2Level	ST_Dvc_ParamDINT	NullType	T073: On/Off point for OptoOut2.	Read/Write
+* OptoOutLogic	ST_Dvc_ParamDINT	NullType	T075: Logic mode (NC or NO) of the OptoOuts. 0: NO/NO (default), 1: NC/NO, 2: NO/NC, 3:NC/NC.	Read/Write
+* Relay1Mode	ST_Dvc_ParamDINT	NullType	T076: Operation of Relay 1.	Read/Write
+* Relay1Level	ST_Dvc_ParamDINT	NullType	T077: On/Off point for Relay1.	Read/Write
+* Relay1OnTime	ST_Dvc_ParamREAL	NullType	T079: On-delay for Relay1 (seconds). Default: 0, Min: 0, Max: 600.	Read/Write
+* Relay1OffTime	ST_Dvc_ParamREAL	NullType	T080: Off-delay for Relay1 (seconds). Default: 0, Min: 0, Max: 600.	Read/Write
+* Relay2Mode	ST_Dvc_ParamDINT	NullType	T081: Operation of Relay 2.	Read/Write
+* Relay2Level	ST_Dvc_ParamDINT	NullType	T082: On/Off point for Relay2.	Read/Write
+* Relay2OnTime	ST_Dvc_ParamREAL	NullType	T084: On-delay for Relay2 (seconds). Default: 0, Min: 0, Max: 600.	Read/Write
+* Relay2OffTime	ST_Dvc_ParamREAL	NullType	T085: Off-delay for Relay2 (seconds). Default: 0, Min: 0, Max: 600.	Read/Write
+* AnalogOutMode	ST_Dvc_ParamDINT	NullType	T088: Analog output mode. 0: OutFreq 0-10V (default), 6: Setpoint 0-10V, 14: Setpoint 0-20mA, 22: Setpoint 4-20mA.	Read/Write
+* AnalogOutLevel	ST_Dvc_ParamREAL	NullType	T090: Setpoint analog out (%). Default: 0, Min: 0, Max 100.	Read/Write
+* AnalogInFilter	ST_Dvc_ParamDINT	NullType	T099	Read/Write
+* SafetyOpenFaultDisable	ST_Dvc_ParamDINT	NullType	T105: Fault behavior when either safety input is de-energied. 0: Enable (default), 1: Disable (our default).	Read/Write
 SafetyOpenFaultReset	ST_Dvc_ParamDINT	NullType	T106: Method of resetting F111. 0: Power cycle (default), 1: Fault clear.	Read/Write
 ENetCommFaultAction	ST_Dvc_ParamDINT	NullType	C143: Behavior if EtherNet/IP comms fail. 0: Fault (default), 1: Stop, 2: Zero Data, 3: Hold Last.	Read/Write
 ENetCommIdleAction	ST_Dvc_ParamDINT	NullType	C144: Behavior if EtherNet/IP comms go idle. 0: Fault (default), 1: Stop, 2: Zero Data, 3: Hold Last.	Read/Write
