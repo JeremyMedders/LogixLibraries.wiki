@@ -231,3 +231,8 @@ ShearPin1Time	ST_Dvc_ParamREAL, A487: Continuous time the drive must be at or ab
 
 
 ## Dependencies
+## Msg_SetParams
+## Msg_SetPathToModule
+## RTC_PulseGen
+## Str_Size
+## Sys_Dvc
