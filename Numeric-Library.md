@@ -10,8 +10,10 @@ Converts an IPV4 address to a string.
 
 ![Num_IPv4toStr](https://user-images.githubusercontent.com/122491027/214757438-feb59e38-39aa-42d1-a815-8f7359f8bad8.PNG)
 
-# Num_IPMACtoStr (WIP)
-Forms a string from a MAC address.
+# Num_ETHMACtoStr
+Forms a string from an Ethernet MAC address.
+![ETHMACtoStr](https://user-images.githubusercontent.com/122491027/215162979-cb6d1a8c-cddc-4026-9d46-0063bec9aaba.PNG)
+
 # Num_DINTtoHex
 Forms a hexadecimal string from a DINT.
 # Num_INTtoHex
