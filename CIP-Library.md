@@ -4,7 +4,7 @@
 # Overview
 This collection of diagnostic instructions align to their corresponding Common Industrial Protocol object.
 
-# Common Objects
+# Common Objects and Functions
 ## 0x01: Identity
 Enumerated by the **ST_Sys_Identity UDT** (52 bytes):
 * VendorID (UINT, attribute 1)
