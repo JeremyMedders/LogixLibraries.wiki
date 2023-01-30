@@ -18,7 +18,7 @@ Enumerated by the UDT **ST_Sys_Identity**:
 
 ### CIP_GetAttrAll_Identity
 
-![image](https://user-images.githubusercontent.com/122491027/215531845-85ad78fb-377a-49e1-9dce-4f2c46635306.png)
+![image](https://user-images.githubusercontent.com/122491027/215532051-1404af2b-2555-41d1-be5c-891c8e64cd54.png)
 
 ## 0xF4: Port
 Enumerated by the UDT **ST_Sys_Port**:
@@ -29,9 +29,9 @@ Enumerated by the UDT **ST_Sys_Port**:
 * TypeName (STR_64, attribute 5)
 * NodeAddress (SINT[82]), attribute 7)
 
-![image](https://user-images.githubusercontent.com/122491027/215532051-1404af2b-2555-41d1-be5c-891c8e64cd54.png)
-
 ### CIP_GetAttrAll_Port
+
+![image](https://user-images.githubusercontent.com/122491027/215531845-85ad78fb-377a-49e1-9dce-4f2c46635306.png)
 
 ## 0xF5: TCP/IP Interface
 Enumerated by the UDT **ST_Sys_TCPIPInterface**:
