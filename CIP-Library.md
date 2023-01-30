@@ -18,6 +18,8 @@ Enumerated by the UDT **ST_Sys_Identity**:
 
 ### CIP_GetAttrAll_Identity
 
+Unpacks the response bytes of a GET_ATTRIBUTES_ALL service request to the Identity Object. 
+
 ![image](https://user-images.githubusercontent.com/122491027/215532051-1404af2b-2555-41d1-be5c-891c8e64cd54.png)
 
 ## 0xF4: Port
@@ -30,6 +32,8 @@ Enumerated by the UDT **ST_Sys_Port**:
 * NodeAddress (SINT[82]), attribute 7)
 
 ### CIP_GetAttrAll_Port
+
+Unpacks the response bytes of a GET_ATTRIBUTES_ALL service request to the Port Object. 
 
 ![image](https://user-images.githubusercontent.com/122491027/215531845-85ad78fb-377a-49e1-9dce-4f2c46635306.png)
 
@@ -47,6 +51,8 @@ Enumerated by the UDT **ST_Sys_TCPIPInterface**:
 * HostName (STR_64, attribute 6)
 
 ### CIP_GetAttrAll_TCPIPInterface
+
+Unpacks the response bytes of a GET_ATTRIBUTES_ALL service request to the TCPIP Interface Object. 
 
 ![image](https://user-images.githubusercontent.com/122491027/215531962-04bf48c2-c469-43a3-b7c3-fa51648f4463.png)
 
@@ -85,6 +91,8 @@ Enumerated by the UDT **ST_Sys_EthernetLink**:
 * AdminState (USINT, attribute 9)
 * Label	(STR_32, attribute 10)
 
-# CIP_GetAttrAll_EthernetLink
+### CIP_GetAttrAll_EthernetLink
+
+Unpacks the response bytes of a GET_ATTRIBUTES_ALL service request to the Ethernet Link Object. 
 
 ![image](https://user-images.githubusercontent.com/122491027/215531770-0348a14b-b726-47f4-98da-af1b047cbdf5.png)
