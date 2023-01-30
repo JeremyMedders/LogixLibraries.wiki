@@ -5,9 +5,20 @@
 This collection of diagnostic instructions align to their corresponding Common Industrial Protocol object.
 
 # CIP_GetAttrAll_Identity
+
+![image](https://user-images.githubusercontent.com/122491027/215532051-1404af2b-2555-41d1-be5c-891c8e64cd54.png)
+
 # CIP_GetAttrAll_Port
+
+![image](https://user-images.githubusercontent.com/122491027/215531845-85ad78fb-377a-49e1-9dce-4f2c46635306.png)
+
 # CIP_GetAttrAll_TCPIPInterface
+
+![image](https://user-images.githubusercontent.com/122491027/215531962-04bf48c2-c469-43a3-b7c3-fa51648f4463.png)
+
 # CIP_GetAttrAll_EthernetLink
+
+![image](https://user-images.githubusercontent.com/122491027/215531770-0348a14b-b726-47f4-98da-af1b047cbdf5.png)
 
 # Common Objects
 ## 0x01: Identity
