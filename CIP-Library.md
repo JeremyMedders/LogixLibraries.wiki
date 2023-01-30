@@ -6,7 +6,7 @@ This collection of diagnostic instructions align to their corresponding Common I
 
 # Common Objects
 ## 0x01: Identity
-Enumerated by the UDT **ST_Sys_Identity** (52 bytes):
+Enumerated by the **ST_Sys_Identity UDT** (52 bytes):
 * VendorID (UINT, attribute 1)
 * DeviceType (UINT, attribute 2)
 * ProductCode (UINT, attribute 3)
@@ -23,7 +23,7 @@ Unpacks the response bytes of a GET_ATTRIBUTES_ALL service request of the Identi
 ![image](https://user-images.githubusercontent.com/122491027/215532051-1404af2b-2555-41d1-be5c-891c8e64cd54.png)
 
 ## 0xF4: Port
-Enumerated by the UDT **ST_Sys_Port** (240 bytes):
+Enumerated by the **ST_Sys_Port UDT** (240 bytes):
 * Type (UINT, attribute 1)
 * Number (UINT, attribute 2)
 * LinkObjectPath (STR_12, attribute 3)
@@ -38,7 +38,7 @@ Unpacks the response bytes of a GET_ATTRIBUTES_ALL service request of the Port O
 ![image](https://user-images.githubusercontent.com/122491027/215531845-85ad78fb-377a-49e1-9dce-4f2c46635306.png)
 
 ## 0xF5: TCP/IP Interface
-Enumerated by the UDT **ST_Sys_TCPIPInterface** (156 bytes):
+Enumerated by the **ST_Sys_TCPIPInterface UDT** (156 bytes):
 * Status (UDINT, attribute 1)
 * Capability (UDINT, attribute 2)
 * Control (UDINT, attribute 3)
@@ -57,7 +57,7 @@ Unpacks the response bytes of a GET_ATTRIBUTES_ALL service request of the TCPIP 
 ![image](https://user-images.githubusercontent.com/122491027/215531962-04bf48c2-c469-43a3-b7c3-fa51648f4463.png)
 
 ## 0xF6: Ethernet Link
-Enumerated by the UDT **ST_Sys_EthernetLink** (160 bytes):
+Enumerated by the **ST_Sys_EthernetLink UDT** (160 bytes):
 * Speed	(UDINT, attribute 1)
 * Flags	(UDINT, attribute 2)
 * PhysicalAddress (USINT[6], attribute 3)
