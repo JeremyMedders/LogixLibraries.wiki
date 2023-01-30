@@ -18,7 +18,7 @@ Enumerated by the **ST_Sys_Identity UDT** (52 bytes):
 
 ### CIP_GetAttrAll_Identity
 
-Unpacks the response bytes of a **GET_ATTRIBUTES_ALL** service request of the Identity Object and stores the result in a UDT instance. 
+Unpacks the response bytes of a **GET_ATTRIBUTES_ALL** service request of the Identity Object into a UDT instance. 
 
 ![image](https://user-images.githubusercontent.com/122491027/215532051-1404af2b-2555-41d1-be5c-891c8e64cd54.png)
 
@@ -33,7 +33,7 @@ Enumerated by the **ST_Sys_Port UDT** (240 bytes):
 
 ### CIP_GetAttrAll_Port
 
-Unpacks the response bytes of a **GET_ATTRIBUTES_ALL** service request of the Port Object and stores the result in a UDT instance. 
+Unpacks the response bytes of a **GET_ATTRIBUTES_ALL** service request of the Port Object into a UDT instance.
 
 ![image](https://user-images.githubusercontent.com/122491027/215531845-85ad78fb-377a-49e1-9dce-4f2c46635306.png)
 
@@ -52,7 +52,7 @@ Enumerated by the **ST_Sys_TCPIPInterface UDT** (156 bytes):
 
 ### CIP_GetAttrAll_TCPIPInterface
 
-Unpacks the response bytes of a **GET_ATTRIBUTES_ALL** service request of the TCPIP Interface Object and stores the result in a UDT instance. 
+Unpacks the response bytes of a **GET_ATTRIBUTES_ALL** service request of the TCPIP Interface Object into a UDT instance. 
 
 ![image](https://user-images.githubusercontent.com/122491027/215531962-04bf48c2-c469-43a3-b7c3-fa51648f4463.png)
 
@@ -93,6 +93,6 @@ Enumerated by the **ST_Sys_EthernetLink UDT** (160 bytes):
 
 ### CIP_GetAttrAll_EthernetLink
 
-Unpacks the response bytes of a **GET_ATTRIBUTES_ALL** service request of the Ethernet Link Object and stores the result in a UDT instance. 
+Unpacks the response bytes of a **GET_ATTRIBUTES_ALL** service request of the Ethernet Link Object into a UDT instance. 
 
 ![image](https://user-images.githubusercontent.com/122491027/215531770-0348a14b-b726-47f4-98da-af1b047cbdf5.png)
