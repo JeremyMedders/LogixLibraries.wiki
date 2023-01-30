@@ -4,6 +4,10 @@
 # Overview
 This collection of diagnostic instructions align to their corresponding Common Industrial Protocol object.
 
+# CIP_GetAttrAll_Identity
+# CIP_GetAttrAll_TCPIPInterface
+# CIP_GetAttrAll_EthernetLink
+
 # Common Objects
 ## 0x01: Identity
 Enumerated by the UDT **ST_Sys_Identity**:
