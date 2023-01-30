@@ -229,15 +229,16 @@ ShearPin1Time	ST_Dvc_ParamREAL, A487: Continuous time the drive must be at or ab
 * IPGateway3	DINT	F703: IP gateway octet 3.	
 * IPGateway4	DINT	F704: IP gateway octet 4.	
 
-# Dvc_PF755
+## Dvc_PF755
+## Dvc_PM500
+## Dvc_PM1000
 
 # Vendors
-## Cisco
+
 ## Endress+Hauser
 ## Mitsubishi
 ## Moxa
 ## Rice Lake
-## Rockwell Automation
 ## Yaskawa
 
 
