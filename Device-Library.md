@@ -3,11 +3,6 @@
 
 # Overview
 
-# Cisco
-## Dvc_CiscoIE4000
-
-![image](https://user-images.githubusercontent.com/122491027/215529768-fab33f2b-d0ab-4ed0-bfed-b402e8210599.png)
-
 # Hardware Types
 * Analog Input
 * Analog Output
@@ -25,13 +20,19 @@
 * Variable Speed Drive
 * Weigh Scale
 
-# Dvc_PF525
+# Cisco
+## Dvc_CiscoIE4000
+
+![image](https://user-images.githubusercontent.com/122491027/215529768-fab33f2b-d0ab-4ed0-bfed-b402e8210599.png)
+
+# Rockwell Automation
+## Dvc_PF525
 Driver for the PowerFlex 525 family of drives.
 * Manages device parameters in programmable code.
-## ST_Dvc_PF525
-## ST_Dvc_PF525_I
-## ST_Dvc_PF525_O
-## ST_Dvc_PF525_P
+### ST_Dvc_PF525
+### ST_Dvc_PF525_I
+### ST_Dvc_PF525_O
+### ST_Dvc_PF525_P
 * **OutSpeed** (REAL, B001: Output frequency present at T1, T2 and T3 (Hz).	)
 * **CmdSpeed** (REAL, B002: Current command frequency (Hz).	
 * **OutCurrent** (REAL, B003: Output current present at T1, T2 and T3 (A).	
