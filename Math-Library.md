@@ -119,7 +119,6 @@ Calculates wet bulb temperature.
 
 ![image](https://user-images.githubusercontent.com/122491027/216382270-f99243f6-5879-4d69-8095-c67058472990.png)
 
-Background:
 Wet bulb temperature is used in cooling tower controls to give an indication of what temperature the cooling tower can achieve. If the wet bulb temperature is 14 degrees C, regardless of how hard you run the cooling tower, you won't be able to go past it (or even reach it). This gives you a limit that you can use as a floor for the cooling tower fan's PID setting to reduce the energy consumption at the fan.
 
 Credit: cardosocea
