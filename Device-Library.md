@@ -31,7 +31,7 @@ Driver for the PowerFlex 525 family of drives.
 * Manages device parameters in programmable code.
 
 ![image](https://user-images.githubusercontent.com/122491027/227015432-e223c688-76e9-4ad2-86bd-58c8c22644ea.png)
-> Chart also represents models that ship with filters installed (25B-D1P4N104 and 25B-D1P4N114 share the same ratings)
+> Chart also represents models that ship with filters installed (25B-D1P4N104 and 25B-D1P4N114 share the same ratings).
 ### ST_Dvc_PF525
 ### ST_Dvc_PF525_I
 ### ST_Dvc_PF525_O
