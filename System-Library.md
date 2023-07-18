@@ -13,5 +13,6 @@
 # Sys_ModuleReset
 # Sys_NodeClass
 # Sys_PrecisionTime
+# Sys_SDCard
 # Sys_TCPIPClass
 # Sys_WallClock
